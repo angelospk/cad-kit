@@ -1,5 +1,7 @@
 # cad-kit
 
+<a href="https://deepwiki.com/angelospk/cad-kit"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki"></a>
+
 A CAD template kit for architectural drawings, with the metre as drawing unit,
 and the generator that builds it.
 
